@@ -23,7 +23,7 @@
     },
     "dependencies": {
         "@sinclair/typebox": "^0.34.52",
-        "@tak-ps/etl": "^11.3.1",
+        "@tak-ps/etl": "^11.5.1",
         "@turf/meta": "^7.4.0",
         "@types/geojson": "^7946.0.16"
     }
